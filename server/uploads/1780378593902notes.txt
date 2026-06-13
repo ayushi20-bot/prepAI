@@ -1,0 +1,68 @@
+# MONI
+
+📍 Gwalior, Madhya Pradesh
+📧 [your.email@example.com](mailto:your.email@example.com) | 📱 +91 XXXXX XXXXX
+🔗 LinkedIn: linkedin.com/in/yourprofile
+🔗 GitHub: github.com/yourusername
+
+## PROFESSIONAL SUMMARY
+
+Computer Science student with knowledge of MERN Stack development, C++, and web technologies. Experienced in building academic and hackathon projects involving AI, cloud computing, and face recognition systems. Strong problem-solving skills with a keen interest in software development and continuous learning.
+
+## EDUCATION
+
+**Bachelor of Technology (Computer Science)**
+College Name, University Name
+Expected Graduation: YYYY
+CGPA: X.XX/10 (if good)
+
+## TECHNICAL SKILLS
+
+* Languages: C++, JavaScript, HTML, CSS
+* Frontend: React.js
+* Backend: Node.js, Express.js
+* Database: MongoDB, MySQL
+* Tools: Git, GitHub, VS Code
+* Concepts: Data Structures & Algorithms, OOP, REST APIs
+
+## PROJECTS
+
+### AI-Powered Job Screening System
+
+* Developed as part of a hackathon project.
+* Built an AI-based system to assist in candidate screening and evaluation.
+* Collaborated in a team environment and contributed to system design and implementation.
+
+### Cloud-Based Attendance System Using Face Recognition
+
+* Designed an attendance management solution using facial recognition technology.
+* Automated attendance tracking and record maintenance.
+* Explored cloud integration concepts for data storage and accessibility.
+
+### Resume Builder Platform
+
+* Developed a web-based application to create professional resumes.
+* Implemented responsive UI and dynamic form handling.
+
+## ACHIEVEMENTS
+
+* Participated in multiple hackathons and technical competitions.
+* Successfully completed academic projects involving AI and cloud technologies.
+
+## CERTIFICATIONS
+
+* Add relevant certifications here (if any).
+
+## SOFT SKILLS
+
+* Problem Solving
+* Teamwork
+* Communication
+* Adaptability
+* Time Management
+
+## HOBBIES & INTERESTS
+
+* Cooking
+* Doodling
+* Learning New Technologies
